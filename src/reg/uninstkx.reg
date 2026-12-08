@@ -1,0 +1,6 @@
+REGEDIT4
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Uninstall\KernelEx]
+"DisplayName"="KernelEx 4.5.2"
+"UninstallString"="\"C:\\WINDOWS\\KernelEx\\uninstall.exe\""
+

@@ -1,0 +1,5 @@
+REGEDIT4
+
+[HKEY_LOCAL_MACHINE\Software\CLASSES\*\shellex\PropertySheetHandlers\KernelEx]
+@="{2338519D-676A-4ff8-99B9-924252B43710}"
+

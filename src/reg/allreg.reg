@@ -1,0 +1,141 @@
+REGEDIT4
+
+[HKEY_LOCAL_MACHINE\Software\KernelEx]
+"InstallDir"="C:\\WINDOWS\\KernelEx"
+"SMDir"="KernelEx"
+"DisableExtensions"=dword:00000000
+
+[HKEY_LOCAL_MACHINE\Software\KernelEx\KnownDLLs]
+"MSIMG32"="MSIMG32.DLL"
+"PDH"="PDH.DLL"
+"PSAPI"="PSAPI.DLL"
+"UXTHEME"="UXTHEME.DLL"
+"WTSAPI32"="WTSAPI32.DLL"
+"USERENV"="USERENV.DLL"
+
+[HKEY_LOCAL_MACHINE\Software\KernelEx\AppSettings]
+
+[HKEY_LOCAL_MACHINE\Software\KernelEx\AppSettings\Configs]
+"*\\KERNELEX\\VERIFY.EXE"="DCFG1"
+"*\\UNICOWS.DLL"="DCFG1"
+"*\\MFC*U.DLL"="WINXP"
+"*\\FIREFOX SETUP *.EXE"="WINXP"
+"*FIREFOX\\UNINSTALL\\HELPER.EXE"="WINXP"
+"*\\FIREFOX*PRE*.INSTALLER.EXE"="WINXP"
+"*\\XUL.DLL"="NT2K"
+"*\\FIREFOX.EXE"="DCFG1"
+"*\\SEAMONKEY SETUP 2*.EXE"="WINXP"
+"*\\SEAMONKEY.EXE"="DCFG1"
+"*\\JAVA.EXE"="DCFG1"
+"*\\JAVAW.EXE"="DCFG1"
+"*\\JVM.DLL"="DCFG1"
+"*\\BIN\\GIMP-2.6.EXE"="NT2K"
+"*\\GIMP-2.6*-SETUP.EXE"="NT2K"
+"*\\QTWEBKIT4.DLL"="WINXP"
+"*\\BIN\\ABIWORD.EXE"="VISTA"
+"*\\NPSWF32.DLL"="NT2K"
+"%WINDIR%\\SYSTEM\\MACROMED\\FLASH\\FLASH10*.OCX"="NT2K"
+"*\\GTA_SA.EXE"="NOHEAP"
+"*\\RAL.EXE"="NOHEAP"
+"*\\BIN\\WIZARDGRAPHICALCLIENT.EXE"="NOHEAP"
+"*\\MPC-HOMECINEMA.1.*.EXE"="WINXP"
+"*\\OFFICE11\\MSO.DLL"="NT2K"
+"*\\OFFICE11\\WORDVIEW.EXE"="NT2K"
+"*\\OFFICE12\\MSO.DLL"="NT2K"
+"*\\OFFICE12\\WORDCONV.EXE"="NT2K"
+"*\\PKMWS.DLL"="DCFG1"
+"*\\GOOGLEEARTH-WIN-*.EXE"="NT2K"
+"*\\GOOGLEEARTHWIN.EXE"="NT2K"
+"*\\GOOGLEEARTHSETUP.EXE"="NT2K"
+"*\\GOOGLE\\GOOGLE EARTH\\CLIENT\\GOOGLEEARTH.EXE"="NT2K"
+"%TEMP%\\GTAPI.DLL"="NT2K"
+"%WINDIR%\\SYSTEM\\MSI.DLL"="DCFG1"
+"%WINDIR%\\SYSTEM\\MSIEXEC.EXE"="DCFG1"
+"*\\OPERA_11*_SETUP.EXE"="WINXP"
+
+[HKEY_LOCAL_MACHINE\Software\KernelEx\AppSettings\Flags]
+"*\\MPREXE.EXE"=dword:00000001
+"*\\KERNEL32.DLL"=dword:00000001
+"*\\SHFOLDER.DLL"=dword:00000001
+"*\\ICMP.DLL"=dword:00000001
+"*\\IPHLPAPI.DLL"=dword:00000001
+"*\\WININET.DLL"=dword:00000001
+"*\\MSHTML.DLL"=dword:00000001
+"*\\SHDOCVW.DLL"=dword:00000001
+"*\\BROWSEUI.DLL"=dword:00000001
+"*\\SHLWAPI.DLL"=dword:00000001
+"*\\SPOOL32.EXE"=dword:00000001
+"*\\WS2_32.DLL"=dword:00000001
+"*\\USP10.DLL"=dword:00000001
+"*\\OPENGL32.DLL"=dword:00000001
+"*\\ATIO9XXX.DLL"=dword:00000001
+"*\\NVOPENGL.DLL"=dword:00000001
+"*\\PBCL.DLL"=dword:00000001
+"*\\PBCLS.DLL"=dword:00000001
+"*\\PBAG.DLL"=dword:00000001
+"*\\PBAGS.DLL"=dword:00000001
+"*\\PBSV.DLL"=dword:00000001
+"*\\PBSVS.DLL"=dword:00000001
+"*\\DXSETUP.EXE"=dword:00000001
+"*\\DXWEBSETUP.EXE"=dword:00000001
+"*\\PROGRAM\\CRASHREP.EXE"=dword:00000001
+"*\\CPC10Q.EXE"=dword:00000001
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows NT\CurrentVersion\AppCompatFlags]
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows NT\CurrentVersion\AppCompatFlags\Custom]
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows NT\CurrentVersion\AppCompatFlags\Custom\{90120000-0020-0409-0000-0000000FF1CE}]
+"KernelEx.sdb"="Office 2007 File Format Converters"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows NT\CurrentVersion\AppCompatFlags\Custom\{90850409-6000-11D3-8CFE-0150048383C9}]
+"KernelEx.sdb"="Word Viewer 2003"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows NT\CurrentVersion\AppCompatFlags\Custom\{90840409-6000-11D3-8CFE-0150048383C9}]
+"KernelEx.sdb"="Excel Viewer 2003"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows NT\CurrentVersion\AppCompatFlags\Custom\{90110409-6000-11D3-8CFE-0150048383C9}]
+"KernelEx.sdb"="Office 2003 Professional"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows NT\CurrentVersion\AppCompatFlags\Custom\{B59EF430-4849-11DF-B1EC-005056806466}]
+"KernelEx.sdb"="Google Earth 5.1"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows NT\CurrentVersion\AppCompatFlags\Custom\{C084BC61-E537-11DE-8616-005056806466}]
+"KernelEx.sdb"="Google Earth 5.1.7894.7252"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows NT\CurrentVersion\AppCompatFlags\Custom\{2EAF7E61-068E-11DF-953C-005056806466}]
+"KernelEx.sdb"="Google Earth 5.2"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows NT\CurrentVersion\AppCompatFlags\Custom\{4286E640-B5FB-11DF-AC4B-005056C00008}]
+"KernelEx.sdb"="Google Earth 5.2.1.1588"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows NT\CurrentVersion\AppCompatFlags\Custom\{6DB7AD00-F781-11DF-9EEF-001279CD8240}]
+"KernelEx.sdb"="Google Earth 6 beta"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows NT\CurrentVersion\AppCompatFlags\Custom\{BE06114F-559D-11E0-B5A1-001D0926B1BF}]
+"KernelEx.sdb"="Google Earth 6.0.2.2074"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows NT\CurrentVersion\AppCompatFlags\Custom\{AC76BA86-7AD7-1033-7B44-A70900000002}]
+"KernelEx.sdb"="Acrobat Reader 7"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Uninstall\KernelEx]
+"DisplayName"="KernelEx 4.5.2"
+"UninstallString"="\"C:\\WINDOWS\\KernelEx\\uninstall.exe\""
+
+[HKEY_LOCAL_MACHINE\Software\CLASSES\CLSID\{2338519D-676A-4ff8-99B9-924252B43710}]
+@="KernelEx Shell Extension"
+
+[HKEY_LOCAL_MACHINE\Software\CLASSES\CLSID\{2338519D-676A-4ff8-99B9-924252B43710}\InProcServer32]
+@="C:\\WINDOWS\\KERNELEX\\SHEET.DLL"
+"ThreadingModel"="Apartment"
+
+[HKEY_LOCAL_MACHINE\Software\CLASSES\*\shellex\PropertySheetHandlers\KernelEx]
+@="{2338519D-676A-4ff8-99B9-924252B43710}"
+
+[HKEY_LOCAL_MACHINE\System\CurrentControlSet\Services\VxD\VKRNLEX]
+"StaticVxD"="C:\\WINDOWS\\KernelEx\\VKrnlEx.vxd"
+
+[HKEY_LOCAL_MACHINE\System\CurrentControlSet\Control\MPRServices\KernelEx]
+"DLLName"="C:\\WINDOWS\\KernelEx\\KernelEx.dll"
+"EntryPoint"="_MprStart@4"
+"StackSize"=dword:00001000

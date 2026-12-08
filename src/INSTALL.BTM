@@ -1,0 +1,25 @@
+@ECHO OFF
+
+:ASKDRIVE
+ECHO.
+INKEY /K"CDEFGHIJKLMNOPQRSTUVWXYZ" Enter target Windows drive letter[C-Z] (or Ctrl-C to abort): %%DRV
+set DRV=%@UPPER[%DRV]
+
+:: verify it exists..
+IF NOT EXIST %DRV:\WINDOWS\SYSTEM.DAT (
+    ECHO.
+    ECHO [ERROR] No Windows98 installation found on %DRV:\WINDOWS!
+    GOTO ASKDRIVE
+)
+
+ECHO.
+ECHO Installing to %DRV:\WINDOWS...
+
+CABEXT -d%DRV: payload.cab
+%DRV:\WINDOWS\REGEDIT.EXE /L:%DRV:\WINDOWS\SYSTEM.DAT /R:%DRV:\WINDOWS\USER.DAT A:\KEX.REG
+
+ECHO.
+ECHO DONE! If no error messages have popped up above, youre done!
+ECHO Eject the floppy disk and reboot into your better Windows 98.
+ECHO KernelEX BootDisk made by codingisfun2831t Copyright 2026.
+ECHO {{DESCRIPTION}}

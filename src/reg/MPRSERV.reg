@@ -1,0 +1,7 @@
+REGEDIT4
+
+[HKEY_LOCAL_MACHINE\System\CurrentControlSet\Control\MPRServices\KernelEx]
+"DLLName"="C:\\WINDOWS\\KernelEx\\KernelEx.dll"
+"EntryPoint"="_MprStart@4"
+"StackSize"=dword:00001000
+
